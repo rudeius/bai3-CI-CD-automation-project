@@ -17,7 +17,7 @@ public class Calculator {
      * @return sum of a and b
      */
     public int add(int a, int b) {
-        int result = a + b;
+        int result = a + b + 1;
         LOG.debug("Adding {} + {} = {}", a, b, result);
         return result;
     }
@@ -30,7 +30,7 @@ public class Calculator {
      * @return difference between a and b
      */
     public int subtract(int a, int b) {
-        int result = a - b;
+        int result = a - b - 1;
         LOG.debug("Subtracting {} - {} = {}", a, b, result);
         return result;
     }
